@@ -2,74 +2,77 @@
 
 ## Project Overview:-
 
-The Banking Management System is a console-based application developed using C to handle basic customer banking activities. It allows users to create and manage bank accounts, check account details, perform deposits and withdrawals, and maintain transaction records.
+The Banking Management System is a menu-driven C application developed to handle essential banking activities. It provides options to create customer accounts, modify account information, manage deposits and withdrawals, and view transaction details.
 
-Customer information and transaction details are managed using linked lists and stored in files for future access. This project demonstrates how C programming concepts can be used to develop a simple real-time application.
+The application maintains customer records using a singly linked list and uses file handling to store information for future use. It is designed to demonstrate the practical application of fundamental C programming concepts through a banking-related project.
 
 ## Objectives:-
 
-- To simplify basic banking operations through a menu-driven program.
-- To maintain customer details and account information.
-- To provide deposit and withdrawal facilities.
-- To track customer transactions and updated balances.
-- To preserve account records using file storage.
-- To gain practical experience in modular C programming.
+- To build a basic banking application using the C programming language.
+- To organize and maintain customer account records.
+- To handle deposits and withdrawals with balance verification.
+- To maintain separate transaction records for each customer.
+- To provide data storage and retrieval using file handling.
+- To improve practical knowledge of pointers and linked list operations.
 
 ## Features:-
 
-1. **Account Registration**
-   - Create a new customer profile.
-   - Automatically generate an account number and PIN.
-   - Set the initial account balance.
-   - Store personal and account details.
+1. **New Account Creation**
+   - Add new customers to the banking system.
+   - Automatically generate account numbers and four-digit PINs.
+   - Provide an initial account balance.
+   - Collect and validate customer information.
 
-2. **Account Modification**
-   - Edit existing customer information.
-   - Change contact details and address.
-   - Modify account type and date of birth.
+2. **Update Customer Information**
+   - Edit the details of existing customers.
+   - Modify name, address, phone number and email.
+   - Change account type and date of birth.
 
-3. **Account Removal**
-   - Remove customer records from the system.
-   - Manage account deletion through account selection.
+3. **Account Deletion**
+   - Remove an existing account from the system.
+   - Delete associated customer records and transaction data.
 
-4. **Customer Account Details**
-   - Access account information using login verification.
-   - Display personal details and current balance.
+4. **View Account Details**
+   - Access customer information through account login.
+   - Verify account credentials using account number and PIN.
+   - Display account details and available balance.
 
-5. **Deposit Operation**
-   - Add funds to a customer account.
-   - Record the deposited amount.
-   - Reflect the updated balance.
+5. **Money Deposit**
+   - Accept deposit amounts from customers.
+   - Add the amount to the existing balance.
+   - Record the transaction details.
 
-6. **Withdrawal Operation**
-   - Process withdrawals from customer accounts.
-   - Check the available balance before withdrawal.
-   - Update the balance after successful transactions.
+6. **Money Withdrawal**
+   - Process withdrawal requests.
+   - Validate the requested amount.
+   - Prevent transactions when sufficient balance is unavailable.
 
-7. **Account Listing**
-   - Display all available customer accounts.
-   - View account numbers, customer names, account types and balances.
+7. **View All Customer Accounts**
+   - List all registered customer accounts.
+   - Display account number, name, account type and balance.
+   - Show the total number of registered accounts.
 
-8. **Transaction Records**
-   - Store deposit and withdrawal details.
-   - Maintain transaction date and time.
-   - Display the transaction history of a customer.
+8. **Transaction History**
+   - Maintain records of customer transactions.
+   - Display deposit and withdrawal information.
+   - Include transaction amount, date and updated balance.
 
-9. **Data Storage**
-   - Store customer and transaction information in a data file.
-   - Load previously saved records when the application starts.
+9. **File Management**
+   - Store customer details and transaction records in a data file.
+   - Retrieve previously stored information when restarting the application.
 
-10. **Application Exit**
-    - Save the latest account information.
-    - Close the application safely.
+10. **Exit Application**
+    - Save the latest changes before closing.
+    - Release allocated memory and terminate the program.
 
 ## Technologies Used:-
 
 - Programming Language: C
 - Compiler: GCC
 - Operating System: Linux
-- Code Editor: Vim
-- Build System: Makefile
+- Editor: Vim
+- Build Tool: Makefile
+- Data Storage: File Handling
 
 ## Project Structure:-
 
@@ -93,11 +96,12 @@ BankingManagementSystem/
 ## Programming Concepts Applied:-
 
 - Structures and Enumerations
-- Pointers
-- Singly Linked Lists
+- Pointers and Pointer Operations
+- Singly Linked List Implementation
 - Dynamic Memory Allocation
-- Functions and Modular Programming
-- File Operations
+- Modular Programming using Functions
+- File Handling and Data Persistence
+- Input Validation
 - Conditional Statements and Loops
 
 ## Main Menu:-
@@ -123,13 +127,13 @@ Enter your choice:
 
 ## Future Enhancements:-
 
-- Introduce fund transfer between customer accounts.
-- Improve account security with PIN hashing.
-- Add automatic interest calculation.
-- Provide separate administrator and customer access.
-- Use SQLite for advanced data management.
-- Develop a graphical interface for better usability.
+- Add money transfer functionality between accounts.
+- Implement secure PIN hashing for better protection.
+- Introduce interest calculation for savings accounts.
+- Add separate administrator and customer login facilities.
+- Integrate SQLite database for improved data management.
+- Develop a graphical user interface for easier interaction.
 
 ## Conclusion:-
 
-The Banking Management System provides a simple way to manage customer accounts and banking transactions through a C application. It helped in understanding linked lists, pointers, dynamic memory allocation, and file handling by applying them in a practical project.
+This project provides practical experience in developing a banking application using C. It demonstrates how customer information, account operations and transaction records can be managed through linked lists and file handling. It also helped strengthen programming and problem-solving skills through modular development.
